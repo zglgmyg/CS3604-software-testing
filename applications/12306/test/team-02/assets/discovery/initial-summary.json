@@ -1,0 +1,68 @@
+{
+  "stats": {
+    "startTime": "2026-12-03T11:13:51.273Z",
+    "duration": 28306.138,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "id": "D01",
+      "title": "D01 late search response must preserve Home banners after Back",
+      "status": "failed",
+      "durationMs": 5376,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('region', { name: 'Home banners', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByRole('region', { name: 'Home banners', exact: true })\n"
+    },
+    {
+      "id": "D02",
+      "title": "D02 selected train-type checkbox can be unchecked with second click",
+      "status": "failed",
+      "durationMs": 4352,
+      "error": "Error: expect(locator).not.toBeChecked() failed\n\nLocator:  getByRole('group', { name: 'Train type', exact: true }).getByRole('checkbox', { name: 'G/C/D', exact: true })\nExpected: not checked\nReceived: checked\nTimeout:  3000ms\n\nCall log:\n  - Expect \"not toBeChecked\" with timeout 3000ms\n  - waiting for getByRole('group', { name: 'Train type', exact: true }).getByRole('checkbox', { name: 'G/C/D', exact: true })\n    7 × locator resolved to <input value=\"gcd\" type=\"checkbox\" name=\"train-type\"/>\n      - unexpected value \"checked\"\n"
+    },
+    {
+      "id": "D03",
+      "title": "D03 multi passenger edit retains independent class and Child choice",
+      "status": "passed",
+      "durationMs": 2579,
+      "error": ""
+    },
+    {
+      "id": "D04",
+      "title": "D04 mixed class total remains 2446 after normal confirm and reload",
+      "status": "passed",
+      "durationMs": 2323,
+      "error": ""
+    },
+    {
+      "id": "D05",
+      "title": "D05 clearing unmatched passenger search restores identities and holder",
+      "status": "passed",
+      "durationMs": 1900,
+      "error": ""
+    },
+    {
+      "id": "D06",
+      "title": "D06 final sale date is accepted as empty route rather than invalid",
+      "status": "passed",
+      "durationMs": 1191,
+      "error": ""
+    },
+    {
+      "id": "D07",
+      "title": "D07 additional info Child can return to Adult",
+      "status": "passed",
+      "durationMs": 1632,
+      "error": ""
+    },
+    {
+      "id": "D08",
+      "title": "D08 contact edit cancellation preserves saved email",
+      "status": "passed",
+      "durationMs": 1423,
+      "error": ""
+    }
+  ]
+}

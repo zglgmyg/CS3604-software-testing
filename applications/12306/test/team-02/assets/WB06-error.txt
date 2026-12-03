@@ -1,0 +1,11 @@
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByText('Sorry, there are no tickets available for the selected ticket class.', { exact: true })
+Expected: visible
+Timeout: 3000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 3000ms
+  - waiting for getByText('Sorry, there are no tickets available for the selected ticket class.', { exact: true })
+

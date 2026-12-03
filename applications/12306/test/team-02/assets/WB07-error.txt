@@ -1,0 +1,28 @@
+Error: expect(locator).toContainText(expected) failed
+
+Locator: getByRole('region', { name: 'Refund information', exact: true })
+Timeout: 3000ms
+- Expected substring  - 1
++ Received string     + 7
+
+- G2002
++
++           Refund information
++             → 
++           Departure date: 
++           Refund amount: 
++           
++         
+
+Call log:
+  - Expect "toContainText" with timeout 3000ms
+  - waiting for getByRole('region', { name: 'Refund information', exact: true })
+    7 × locator resolved to <section role="region" class="refund-region" aria-label="Refund information">…</section>
+      - unexpected value "
+          Refund information
+            → 
+          Departure date: 
+          Refund amount: 
+          
+        "
+

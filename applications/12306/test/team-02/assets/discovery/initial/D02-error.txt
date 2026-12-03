@@ -1,0 +1,13 @@
+Error: expect(locator).not.toBeChecked() failed
+
+Locator:  getByRole('group', { name: 'Train type', exact: true }).getByRole('checkbox', { name: 'G/C/D', exact: true })
+Expected: not checked
+Received: checked
+Timeout:  3000ms
+
+Call log:
+  - Expect "not toBeChecked" with timeout 3000ms
+  - waiting for getByRole('group', { name: 'Train type', exact: true }).getByRole('checkbox', { name: 'G/C/D', exact: true })
+    7 × locator resolved to <input value="gcd" type="checkbox" name="train-type"/>
+      - unexpected value "checked"
+

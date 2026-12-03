@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "startTime": "2026-12-03T11:14:44.359Z",
+    "duration": 14800.751,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "id": "D01",
+      "title": "D01 late search response must preserve Home banners after Back",
+      "status": "failed",
+      "durationMs": 4999,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('region', { name: 'Home banners', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByRole('region', { name: 'Home banners', exact: true })\n"
+    },
+    {
+      "id": "D02",
+      "title": "D02 selected train-type checkbox can be unchecked with second click",
+      "status": "failed",
+      "durationMs": 4207,
+      "error": "Error: expect(locator).not.toBeChecked() failed\n\nLocator:  getByRole('group', { name: 'Train type', exact: true }).getByRole('checkbox', { name: 'G/C/D', exact: true })\nExpected: not checked\nReceived: checked\nTimeout:  3000ms\n\nCall log:\n  - Expect \"not toBeChecked\" with timeout 3000ms\n  - waiting for getByRole('group', { name: 'Train type', exact: true }).getByRole('checkbox', { name: 'G/C/D', exact: true })\n    7 × locator resolved to <input value=\"gcd\" type=\"checkbox\" name=\"train-type\"/>\n      - unexpected value \"checked\"\n"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Error: expect(locator).toHaveCount(expected) failed
+
+Locator:  locator('#orders-results tr[data-order-id]')
+Expected: 0
+Received: 1
+Timeout:  3000ms
+
+Call log:
+  - Expect "toHaveCount" with timeout 3000ms
+  - waiting for locator('#orders-results tr[data-order-id]')
+    7 × locator resolved to 1 element
+      - unexpected value "1"
+

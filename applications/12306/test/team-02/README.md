@@ -64,3 +64,12 @@ npx.cmd playwright show-report playwright-report
 现有证据在assets/下，文档链接具体轮次。结果JSON包含执行时间、账号/乘客身份、响应及断言结果。期望行为依据来自requirements/requirements.yaml，未把目标实现的结果当作参考系统预期。
 
 后续运行的截图及附件位于test-results/submission/和playwright-report/。请先保存需保留的证据再再次运行。只提交选定证据，不提交node_modules、运行时数据库或整份生成报告。脚本通过页面完成状态变更，监听响应以记录结果。
+
+
+## 后续补充：本地已复现结果
+
+已补充云端原先没有的六类候选及隔离自动化测试：非法日历日期、真实姓名订单查询被拒绝、陈旧余票错误进入确认、连续退款详情丢失、迟到查询覆盖首页、复选框无法取消。
+
+**最终按根因合并为 10 类缺陷候选**；空邮箱与空手机号合并一类，大小写变体、姓名字符变体、退款关联状态不重复计数。现有默认提交集保持原样；整合清单、评估限制和新增测试运行命令见 [最终汇总 FINAL_RESULTS.md](FINAL_RESULTS.md)。
+
+新增实测结果见 [ASSESSMENT.md](ASSESSMENT.md) 和 [DISCOVERY.md](DISCOVERY.md)。参考系统尚未对照，最终计分由课程方判断。

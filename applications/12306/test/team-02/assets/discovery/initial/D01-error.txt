@@ -1,0 +1,11 @@
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByRole('region', { name: 'Home banners', exact: true })
+Expected: visible
+Timeout: 3000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 3000ms
+  - waiting for getByRole('region', { name: 'Home banners', exact: true })
+

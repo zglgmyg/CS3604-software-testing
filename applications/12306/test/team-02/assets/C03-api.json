@@ -1,0 +1,592 @@
+[
+  {
+    "request": {
+      "action": "bootstrap",
+      "data": {}
+    },
+    "status": 200,
+    "response": {
+      "user": null,
+      "defaults": {
+        "from": "Beijing",
+        "to": "Shanghai",
+        "date": "2026-07-21"
+      },
+      "stations": [
+        {
+          "city": "Shanghai",
+          "label": "Shanghai (上海)",
+          "cn": "上海",
+          "pinyin": [
+            "shang",
+            "shanghai",
+            "上海"
+          ],
+          "group": "PQRST"
+        },
+        {
+          "city": "Beijing",
+          "label": "Beijing (北京)",
+          "cn": "北京",
+          "pinyin": [
+            "bei",
+            "beijing",
+            "北京"
+          ],
+          "group": "ABCDE"
+        },
+        {
+          "city": "Yancheng",
+          "label": "Yancheng (盐城)",
+          "cn": "盐城",
+          "pinyin": [
+            "yan",
+            "yancheng",
+            "盐城"
+          ],
+          "group": "UVWXYZ"
+        },
+        {
+          "city": "Lhasa",
+          "label": "Lhasa (拉萨)",
+          "cn": "拉萨",
+          "pinyin": [
+            "lhasa",
+            "lasa",
+            "拉萨"
+          ],
+          "group": "KLMNO"
+        }
+      ],
+      "sale_start": "2026-07-21",
+      "sale_end": "2026-08-04",
+      "now": "2026-07-21T00:00:00.001924+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "login",
+      "data": {
+        "identifier": "[REDACTED]",
+        "password": "[REDACTED]"
+      }
+    },
+    "status": 200,
+    "response": {
+      "user": {
+        "username": "[REDACTED]",
+        "email": "[REDACTED]",
+        "mobile": "[REDACTED]",
+        "name": "orders_upcoming_user",
+        "nationality": "China",
+        "id_type": "Foreign passport",
+        "id_number": "[REDACTED]",
+        "passport": "[REDACTED]",
+        "gender": "Male",
+        "passenger_type": "Adult",
+        "verified": true,
+        "passport_expiry": "[REDACTED]",
+        "dob": "[REDACTED]"
+      },
+      "message": "Login successful.",
+      "now": "2026-07-21T00:00:00.267651+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "booking",
+      "data": {
+        "train": "G1001",
+        "date": "2026-07-22",
+        "from": "Shanghai",
+        "to": "Beijing"
+      }
+    },
+    "status": 200,
+    "response": {
+      "train": {
+        "number": "G1001",
+        "from_city": "Shanghai",
+        "to_city": "Beijing",
+        "from_station": "Shanghai Hongqiao",
+        "to_station": "Beijing South",
+        "from_label": "Shanghai (上海)",
+        "to_label": "Beijing (北京)",
+        "departure": "08:00",
+        "arrival": "13:00",
+        "duration": 300,
+        "second_price": 576,
+        "second_price_text": "CNY 576",
+        "fares": {
+          "business": {
+            "label": "business-class seat",
+            "option_label": "Business-class seat",
+            "price": 1870,
+            "discount": "32% off",
+            "available": 1,
+            "available_text": "1 left",
+            "display": "business-class seat ( ￥1870.0 ) 32% off 1 left"
+          },
+          "first": {
+            "label": "first-class seat",
+            "option_label": "First-class seat",
+            "price": 967,
+            "discount": "24% off",
+            "available": 0,
+            "available_text": "None left",
+            "display": "first-class seat ( ￥967.0 ) 24% off None left"
+          },
+          "second": {
+            "label": "second-class seat",
+            "option_label": "Second-class seat",
+            "price": 576,
+            "discount": "27% off",
+            "available": 0,
+            "available_text": "None left",
+            "display": "second-class seat ( ￥576.0 ) 27% off None left"
+          },
+          "standing": {
+            "label": "standing ticket",
+            "option_label": "Standing ticket",
+            "price": 576,
+            "discount": "27% off",
+            "available": "Enough",
+            "available_text": "Enough left",
+            "display": "standing ticket ( ￥576.0 ) 27% off Enough left"
+          }
+        },
+        "any_available": true,
+        "refund_deadline": "2026-07-22T00:00:00+08:00"
+      },
+      "date": "2026-07-22",
+      "from": "Shanghai",
+      "to": "Beijing",
+      "from_label": "Shanghai (上海)",
+      "to_label": "Beijing (北京)",
+      "from_station": "Shanghai Hongqiao",
+      "to_station": "Beijing South",
+      "passengers": [
+        {
+          "id": 16,
+          "name": "orders_upcoming_user",
+          "nationality": "China",
+          "passport": "[REDACTED]",
+          "id_number": "[REDACTED]",
+          "id_type": "Foreign passport",
+          "email": "[REDACTED]",
+          "mobile": "[REDACTED]",
+          "passenger_type": "Adult",
+          "gender": "Male",
+          "holder": true,
+          "passport_expiry": "[REDACTED]",
+          "dob": "[REDACTED]"
+        }
+      ],
+      "now": "2026-07-21T00:00:00.397617+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "create_order",
+      "data": {
+        "train": "G1001",
+        "date": "2026-07-22",
+        "from": "Shanghai",
+        "to": "Beijing",
+        "passengers": [
+          {
+            "passenger_id": 16,
+            "ticket_class": "business",
+            "ticket_type": "Adult"
+          }
+        ]
+      }
+    },
+    "status": 200,
+    "response": {
+      "order": {
+        "id": 2,
+        "order_no": "E20260721000000254D",
+        "train_number": "G1001",
+        "from_city": "Shanghai",
+        "to_city": "Beijing",
+        "from_station": "Shanghai Hongqiao",
+        "to_station": "Beijing South",
+        "departure_date": "2026-07-22",
+        "departure_time": "08:00",
+        "arrival_time": "13:00",
+        "duration": 300,
+        "status": "unpaid",
+        "status_label": "Unpaid",
+        "created_at": "2026-07-21T00:00:00.667475+08:00",
+        "booking_date": "2026-07-21",
+        "total": 1870,
+        "total_text": "￥1870.00",
+        "payment_deadline": "2026-07-21T00:20:00.667475+08:00",
+        "refund_deadline": "2026-07-22T00:00:00+08:00",
+        "remaining_seconds": 1200,
+        "refundable": false,
+        "passengers": [
+          {
+            "name": "orders_upcoming_user",
+            "id_type": "Foreign passport",
+            "id_number": "[REDACTED]",
+            "passport": "[REDACTED]",
+            "nationality": "China",
+            "ticket_class": "business",
+            "ticket_class_label": "Business-class seat",
+            "ticket_type": "Adult",
+            "price": 1870,
+            "price_text": "￥1870.00",
+            "coach": "01",
+            "seat": "01A",
+            "seat_berth": "Window"
+          }
+        ]
+      },
+      "message": "Order submitted successfully.",
+      "now": "2026-07-21T00:00:00.668998+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "get_order",
+      "data": {
+        "id": "2"
+      }
+    },
+    "status": 200,
+    "response": {
+      "order": {
+        "id": 2,
+        "order_no": "E20260721000000254D",
+        "train_number": "G1001",
+        "from_city": "Shanghai",
+        "to_city": "Beijing",
+        "from_station": "Shanghai Hongqiao",
+        "to_station": "Beijing South",
+        "departure_date": "2026-07-22",
+        "departure_time": "08:00",
+        "arrival_time": "13:00",
+        "duration": 300,
+        "status": "unpaid",
+        "status_label": "Unpaid",
+        "created_at": "2026-07-21T00:00:00.667475+08:00",
+        "booking_date": "2026-07-21",
+        "total": 1870,
+        "total_text": "￥1870.00",
+        "payment_deadline": "2026-07-21T00:20:00.667475+08:00",
+        "refund_deadline": "2026-07-22T00:00:00+08:00",
+        "remaining_seconds": 1200,
+        "refundable": false,
+        "passengers": [
+          {
+            "name": "orders_upcoming_user",
+            "id_type": "Foreign passport",
+            "id_number": "[REDACTED]",
+            "passport": "[REDACTED]",
+            "nationality": "China",
+            "ticket_class": "business",
+            "ticket_class_label": "Business-class seat",
+            "ticket_type": "Adult",
+            "price": 1870,
+            "price_text": "￥1870.00",
+            "coach": "01",
+            "seat": "01A",
+            "seat_berth": "Window"
+          }
+        ]
+      },
+      "now": "2026-07-21T00:00:00.722272+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "get_order",
+      "data": {
+        "id": "2"
+      }
+    },
+    "status": 200,
+    "response": {
+      "order": {
+        "id": 2,
+        "order_no": "E20260721000000254D",
+        "train_number": "G1001",
+        "from_city": "Shanghai",
+        "to_city": "Beijing",
+        "from_station": "Shanghai Hongqiao",
+        "to_station": "Beijing South",
+        "departure_date": "2026-07-22",
+        "departure_time": "08:00",
+        "arrival_time": "13:00",
+        "duration": 300,
+        "status": "unpaid",
+        "status_label": "Unpaid",
+        "created_at": "2026-07-21T00:00:00.667475+08:00",
+        "booking_date": "2026-07-21",
+        "total": 1870,
+        "total_text": "￥1870.00",
+        "payment_deadline": "2026-07-21T00:20:00.667475+08:00",
+        "refund_deadline": "2026-07-22T00:00:00+08:00",
+        "remaining_seconds": 1200,
+        "refundable": false,
+        "passengers": [
+          {
+            "name": "orders_upcoming_user",
+            "id_type": "Foreign passport",
+            "id_number": "[REDACTED]",
+            "passport": "[REDACTED]",
+            "nationality": "China",
+            "ticket_class": "business",
+            "ticket_class_label": "Business-class seat",
+            "ticket_type": "Adult",
+            "price": 1870,
+            "price_text": "￥1870.00",
+            "coach": "01",
+            "seat": "01A",
+            "seat_berth": "Window"
+          }
+        ]
+      },
+      "now": "2026-07-21T00:00:00.744658+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "pay_order",
+      "data": {
+        "id": "2"
+      }
+    },
+    "status": 200,
+    "response": {
+      "order": {
+        "id": 2,
+        "order_no": "E20260721000000254D",
+        "train_number": "G1001",
+        "from_city": "Shanghai",
+        "to_city": "Beijing",
+        "from_station": "Shanghai Hongqiao",
+        "to_station": "Beijing South",
+        "departure_date": "2026-07-22",
+        "departure_time": "08:00",
+        "arrival_time": "13:00",
+        "duration": 300,
+        "status": "paid",
+        "status_label": "Paid",
+        "created_at": "2026-07-21T00:00:00.667475+08:00",
+        "booking_date": "2026-07-21",
+        "total": 1870,
+        "total_text": "￥1870.00",
+        "payment_deadline": "2026-07-21T00:20:00.667475+08:00",
+        "refund_deadline": "2026-07-22T00:00:00+08:00",
+        "remaining_seconds": 1200,
+        "refundable": true,
+        "passengers": [
+          {
+            "name": "orders_upcoming_user",
+            "id_type": "Foreign passport",
+            "id_number": "[REDACTED]",
+            "passport": "[REDACTED]",
+            "nationality": "China",
+            "ticket_class": "business",
+            "ticket_class_label": "Business-class seat",
+            "ticket_type": "Adult",
+            "price": 1870,
+            "price_text": "￥1870.00",
+            "coach": "01",
+            "seat": "01A",
+            "seat_berth": "Window"
+          }
+        ]
+      },
+      "message": "Payment successful.",
+      "now": "2026-07-21T00:00:00.816014+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "get_order",
+      "data": {
+        "id": "2"
+      }
+    },
+    "status": 200,
+    "response": {
+      "order": {
+        "id": 2,
+        "order_no": "E20260721000000254D",
+        "train_number": "G1001",
+        "from_city": "Shanghai",
+        "to_city": "Beijing",
+        "from_station": "Shanghai Hongqiao",
+        "to_station": "Beijing South",
+        "departure_date": "2026-07-22",
+        "departure_time": "08:00",
+        "arrival_time": "13:00",
+        "duration": 300,
+        "status": "paid",
+        "status_label": "Paid",
+        "created_at": "2026-07-21T00:00:00.667475+08:00",
+        "booking_date": "2026-07-21",
+        "total": 1870,
+        "total_text": "￥1870.00",
+        "payment_deadline": "2026-07-21T00:20:00.667475+08:00",
+        "refund_deadline": "2026-07-22T00:00:00+08:00",
+        "remaining_seconds": 1200,
+        "refundable": true,
+        "passengers": [
+          {
+            "name": "orders_upcoming_user",
+            "id_type": "Foreign passport",
+            "id_number": "[REDACTED]",
+            "passport": "[REDACTED]",
+            "nationality": "China",
+            "ticket_class": "business",
+            "ticket_class_label": "Business-class seat",
+            "ticket_type": "Adult",
+            "price": 1870,
+            "price_text": "￥1870.00",
+            "coach": "01",
+            "seat": "01A",
+            "seat_berth": "Window"
+          }
+        ]
+      },
+      "now": "2026-07-21T00:00:00.844493+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "orders",
+      "data": {
+        "tab": "upcoming"
+      }
+    },
+    "status": 200,
+    "response": {
+      "orders": [
+        {
+          "id": 2,
+          "order_no": "E20260721000000254D",
+          "train_number": "G1001",
+          "from_city": "Shanghai",
+          "to_city": "Beijing",
+          "from_station": "Shanghai Hongqiao",
+          "to_station": "Beijing South",
+          "departure_date": "2026-07-22",
+          "departure_time": "08:00",
+          "arrival_time": "13:00",
+          "duration": 300,
+          "status": "paid",
+          "status_label": "Paid",
+          "created_at": "2026-07-21T00:00:00.667475+08:00",
+          "booking_date": "2026-07-21",
+          "total": 1870,
+          "total_text": "￥1870.00",
+          "payment_deadline": "2026-07-21T00:20:00.667475+08:00",
+          "refund_deadline": "2026-07-22T00:00:00+08:00",
+          "remaining_seconds": 1200,
+          "refundable": true,
+          "passengers": [
+            {
+              "name": "orders_upcoming_user",
+              "id_type": "Foreign passport",
+              "id_number": "[REDACTED]",
+              "passport": "[REDACTED]",
+              "nationality": "China",
+              "ticket_class": "business",
+              "ticket_class_label": "Business-class seat",
+              "ticket_type": "Adult",
+              "price": 1870,
+              "price_text": "￥1870.00",
+              "coach": "01",
+              "seat": "01A",
+              "seat_berth": "Window"
+            }
+          ]
+        }
+      ],
+      "tab": "upcoming",
+      "now": "2026-07-21T00:00:00.973780+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "orders",
+      "data": {
+        "tab": "upcoming",
+        "date_type": "departure",
+        "start_date": "2026-07-22",
+        "end_date": "2026-07-22",
+        "keyword": "G1001"
+      }
+    },
+    "status": 200,
+    "response": {
+      "orders": [
+        {
+          "id": 2,
+          "order_no": "E20260721000000254D",
+          "train_number": "G1001",
+          "from_city": "Shanghai",
+          "to_city": "Beijing",
+          "from_station": "Shanghai Hongqiao",
+          "to_station": "Beijing South",
+          "departure_date": "2026-07-22",
+          "departure_time": "08:00",
+          "arrival_time": "13:00",
+          "duration": 300,
+          "status": "paid",
+          "status_label": "Paid",
+          "created_at": "2026-07-21T00:00:00.667475+08:00",
+          "booking_date": "2026-07-21",
+          "total": 1870,
+          "total_text": "￥1870.00",
+          "payment_deadline": "2026-07-21T00:20:00.667475+08:00",
+          "refund_deadline": "2026-07-22T00:00:00+08:00",
+          "remaining_seconds": 1200,
+          "refundable": true,
+          "passengers": [
+            {
+              "name": "orders_upcoming_user",
+              "id_type": "Foreign passport",
+              "id_number": "[REDACTED]",
+              "passport": "[REDACTED]",
+              "nationality": "China",
+              "ticket_class": "business",
+              "ticket_class_label": "Business-class seat",
+              "ticket_type": "Adult",
+              "price": 1870,
+              "price_text": "￥1870.00",
+              "coach": "01",
+              "seat": "01A",
+              "seat_berth": "Window"
+            }
+          ]
+        }
+      ],
+      "tab": "upcoming",
+      "now": "2026-07-21T00:00:01.135211+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "orders",
+      "data": {
+        "tab": "upcoming",
+        "date_type": "departure",
+        "start_date": "2026-07-23",
+        "end_date": "2026-07-22",
+        "keyword": "G1001"
+      }
+    },
+    "status": 200,
+    "response": {
+      "orders": [],
+      "tab": "upcoming",
+      "now": "2026-07-21T00:00:01.219292+08:00"
+    }
+  }
+]

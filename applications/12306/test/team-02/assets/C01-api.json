@@ -1,0 +1,206 @@
+[
+  {
+    "request": {
+      "action": "bootstrap",
+      "data": {}
+    },
+    "status": 200,
+    "response": {
+      "user": null,
+      "defaults": {
+        "from": "Beijing",
+        "to": "Shanghai",
+        "date": "2026-07-21"
+      },
+      "stations": [
+        {
+          "city": "Shanghai",
+          "label": "Shanghai (上海)",
+          "cn": "上海",
+          "pinyin": [
+            "shang",
+            "shanghai",
+            "上海"
+          ],
+          "group": "PQRST"
+        },
+        {
+          "city": "Beijing",
+          "label": "Beijing (北京)",
+          "cn": "北京",
+          "pinyin": [
+            "bei",
+            "beijing",
+            "北京"
+          ],
+          "group": "ABCDE"
+        },
+        {
+          "city": "Yancheng",
+          "label": "Yancheng (盐城)",
+          "cn": "盐城",
+          "pinyin": [
+            "yan",
+            "yancheng",
+            "盐城"
+          ],
+          "group": "UVWXYZ"
+        },
+        {
+          "city": "Lhasa",
+          "label": "Lhasa (拉萨)",
+          "cn": "拉萨",
+          "pinyin": [
+            "lhasa",
+            "lasa",
+            "拉萨"
+          ],
+          "group": "KLMNO"
+        }
+      ],
+      "sale_start": "2026-07-21",
+      "sale_end": "2026-08-04",
+      "now": "2026-07-21T00:00:00.001092+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "login",
+      "data": {
+        "identifier": "[REDACTED]",
+        "password": "[REDACTED]"
+      }
+    },
+    "status": 200,
+    "response": {
+      "user": {
+        "username": "[REDACTED]",
+        "email": "[REDACTED]",
+        "mobile": "[REDACTED]",
+        "name": "passenger_manager_user",
+        "nationality": "China",
+        "id_type": "Foreign passport",
+        "id_number": "[REDACTED]",
+        "passport": "[REDACTED]",
+        "gender": "Male",
+        "passenger_type": "Adult",
+        "verified": true,
+        "passport_expiry": "[REDACTED]",
+        "dob": "[REDACTED]"
+      },
+      "message": "Login successful.",
+      "now": "2026-07-21T00:00:00.289816+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "passengers",
+      "data": {}
+    },
+    "status": 200,
+    "response": {
+      "passengers": [
+        {
+          "id": 14,
+          "name": "passenger_manager_user",
+          "nationality": "China",
+          "passport": "[REDACTED]",
+          "id_number": "[REDACTED]",
+          "id_type": "Foreign passport",
+          "email": "[REDACTED]",
+          "mobile": "[REDACTED]",
+          "passenger_type": "Adult",
+          "gender": "Male",
+          "holder": true,
+          "passport_expiry": "[REDACTED]",
+          "dob": "[REDACTED]"
+        }
+      ],
+      "now": "2026-07-21T00:00:00.430269+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "passenger_add",
+      "data": {
+        "nationality": "China",
+        "name": "First Passenger",
+        "passport": "[REDACTED]",
+        "passport_expiry": "[REDACTED]",
+        "dob": "[REDACTED]",
+        "gender": "Male",
+        "email": "[REDACTED]",
+        "mobile": "[REDACTED]",
+        "passenger_type": "Adult"
+      }
+    },
+    "status": 200,
+    "response": {
+      "message": "Passenger added successfully.",
+      "id": 43,
+      "now": "2026-07-21T00:00:00.810705+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "passengers",
+      "data": {}
+    },
+    "status": 200,
+    "response": {
+      "passengers": [
+        {
+          "id": 14,
+          "name": "passenger_manager_user",
+          "nationality": "China",
+          "passport": "[REDACTED]",
+          "id_number": "[REDACTED]",
+          "id_type": "Foreign passport",
+          "email": "[REDACTED]",
+          "mobile": "[REDACTED]",
+          "passenger_type": "Adult",
+          "gender": "Male",
+          "holder": true,
+          "passport_expiry": "[REDACTED]",
+          "dob": "[REDACTED]"
+        },
+        {
+          "id": 43,
+          "name": "First Passenger",
+          "nationality": "China",
+          "passport": "[REDACTED]",
+          "id_number": "[REDACTED]",
+          "id_type": "Foreign passport",
+          "email": "[REDACTED]",
+          "mobile": "[REDACTED]",
+          "passenger_type": "Adult",
+          "gender": "Male",
+          "holder": false,
+          "passport_expiry": "[REDACTED]",
+          "dob": "[REDACTED]"
+        }
+      ],
+      "now": "2026-07-21T00:00:00.871411+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "passenger_add",
+      "data": {
+        "nationality": "China",
+        "name": "Second Passenger",
+        "passport": "[REDACTED]",
+        "passport_expiry": "[REDACTED]",
+        "dob": "[REDACTED]",
+        "gender": "Male",
+        "email": "[REDACTED]",
+        "mobile": "[REDACTED]",
+        "passenger_type": "Adult"
+      }
+    },
+    "status": 400,
+    "response": {
+      "error": "Passport number already exists."
+    }
+  }
+]

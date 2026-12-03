@@ -1,0 +1,11 @@
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByText('Please choose a departure date from 2026-07-21 through 2026-08-04.', { exact: true })
+Expected: visible
+Timeout: 3000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 3000ms
+  - waiting for getByText('Please choose a departure date from 2026-07-21 through 2026-08-04.', { exact: true })
+

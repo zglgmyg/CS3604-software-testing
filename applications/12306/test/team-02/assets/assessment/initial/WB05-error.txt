@@ -1,0 +1,13 @@
+Error: expect(locator).toHaveText(expected) failed
+
+Locator:  locator('.filter-error')
+Expected: ""
+Received: "Please enter a valid search condition."
+Timeout:  3000ms
+
+Call log:
+  - Expect "toHaveText" with timeout 3000ms
+  - waiting for locator('.filter-error')
+    7 × locator resolved to <div class="filter-error">…</div>
+      - unexpected value "Please enter a valid search condition."
+

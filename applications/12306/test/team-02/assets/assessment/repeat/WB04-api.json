@@ -1,0 +1,88 @@
+[
+  {
+    "request": {
+      "action": "bootstrap",
+      "data": {}
+    },
+    "status": 200,
+    "response": {
+      "user": null,
+      "defaults": {
+        "from": "Beijing",
+        "to": "Shanghai",
+        "date": "2026-07-21"
+      },
+      "stations": [
+        {
+          "city": "Shanghai",
+          "label": "Shanghai (上海)",
+          "cn": "上海",
+          "pinyin": [
+            "shang",
+            "shanghai",
+            "上海"
+          ],
+          "group": "PQRST"
+        },
+        {
+          "city": "Beijing",
+          "label": "Beijing (北京)",
+          "cn": "北京",
+          "pinyin": [
+            "bei",
+            "beijing",
+            "北京"
+          ],
+          "group": "ABCDE"
+        },
+        {
+          "city": "Yancheng",
+          "label": "Yancheng (盐城)",
+          "cn": "盐城",
+          "pinyin": [
+            "yan",
+            "yancheng",
+            "盐城"
+          ],
+          "group": "UVWXYZ"
+        },
+        {
+          "city": "Lhasa",
+          "label": "Lhasa (拉萨)",
+          "cn": "拉萨",
+          "pinyin": [
+            "lhasa",
+            "lasa",
+            "拉萨"
+          ],
+          "group": "KLMNO"
+        }
+      ],
+      "sale_start": "2026-07-21",
+      "sale_end": "2026-08-04",
+      "now": "2026-07-21T00:00:00.001119+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "search",
+      "data": {
+        "from": "Shanghai",
+        "to": "Beijing",
+        "date": "2026-07-32"
+      }
+    },
+    "status": 200,
+    "response": {
+      "from": "Shanghai",
+      "to": "Beijing",
+      "date": "2026-07-32",
+      "from_label": "Shanghai (上海)",
+      "to_label": "Beijing (北京)",
+      "trains": [],
+      "count": 0,
+      "transfers": [],
+      "now": "2026-07-21T00:00:00.445390+08:00"
+    }
+  }
+]

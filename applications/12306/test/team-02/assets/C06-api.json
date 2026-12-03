@@ -1,0 +1,138 @@
+[
+  {
+    "request": {
+      "action": "bootstrap",
+      "data": {}
+    },
+    "status": 200,
+    "response": {
+      "user": null,
+      "defaults": {
+        "from": "Beijing",
+        "to": "Shanghai",
+        "date": "2026-07-21"
+      },
+      "stations": [
+        {
+          "city": "Shanghai",
+          "label": "Shanghai (上海)",
+          "cn": "上海",
+          "pinyin": [
+            "shang",
+            "shanghai",
+            "上海"
+          ],
+          "group": "PQRST"
+        },
+        {
+          "city": "Beijing",
+          "label": "Beijing (北京)",
+          "cn": "北京",
+          "pinyin": [
+            "bei",
+            "beijing",
+            "北京"
+          ],
+          "group": "ABCDE"
+        },
+        {
+          "city": "Yancheng",
+          "label": "Yancheng (盐城)",
+          "cn": "盐城",
+          "pinyin": [
+            "yan",
+            "yancheng",
+            "盐城"
+          ],
+          "group": "UVWXYZ"
+        },
+        {
+          "city": "Lhasa",
+          "label": "Lhasa (拉萨)",
+          "cn": "拉萨",
+          "pinyin": [
+            "lhasa",
+            "lasa",
+            "拉萨"
+          ],
+          "group": "KLMNO"
+        }
+      ],
+      "sale_start": "2026-07-21",
+      "sale_end": "2026-08-04",
+      "now": "2026-07-21T00:00:00.001140+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "recover_verify",
+      "data": {
+        "email": "[REDACTED]",
+        "id_number": "[REDACTED]"
+      }
+    },
+    "status": 200,
+    "response": {
+      "verified": true,
+      "now": "2026-07-21T00:00:00.242915+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "recover_reset",
+      "data": {
+        "email": "[REDACTED]",
+        "id_number": "[REDACTED]",
+        "new_password": "[REDACTED]",
+        "confirm": "[REDACTED]"
+      }
+    },
+    "status": 200,
+    "response": {
+      "message": "Password reset successful.",
+      "now": "2026-07-21T00:00:00.328953+08:00"
+    }
+  },
+  {
+    "request": {
+      "action": "login",
+      "data": {
+        "identifier": "[REDACTED]",
+        "password": "[REDACTED]"
+      }
+    },
+    "status": 400,
+    "response": {
+      "error": "Incorrect password."
+    }
+  },
+  {
+    "request": {
+      "action": "login",
+      "data": {
+        "identifier": "[REDACTED]",
+        "password": "[REDACTED]"
+      }
+    },
+    "status": 200,
+    "response": {
+      "user": {
+        "username": "[REDACTED]",
+        "email": "[REDACTED]",
+        "mobile": "[REDACTED]",
+        "name": "reset_user",
+        "nationality": "China",
+        "id_type": "Foreign passport",
+        "id_number": "[REDACTED]",
+        "passport": "[REDACTED]",
+        "gender": "Male",
+        "passenger_type": "Adult",
+        "verified": true,
+        "passport_expiry": "[REDACTED]",
+        "dob": "[REDACTED]"
+      },
+      "message": "Login successful.",
+      "now": "2026-07-21T00:00:00.724586+08:00"
+    }
+  }
+]

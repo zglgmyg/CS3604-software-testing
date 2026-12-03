@@ -1,0 +1,54 @@
+{
+  "stats": {
+    "startTime": "2026-12-03T11:01:06.185Z",
+    "duration": 45472.153999999995,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "id": "WB01",
+      "title": "WB01 duplicate passport with identical name must be rejected",
+      "status": "failed",
+      "durationMs": 5735,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Passport number already exists.', { exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByText('Passport number already exists.', { exact: true })\n"
+    },
+    {
+      "id": "WB02",
+      "title": "WB02 identical names with different passports retain both identities",
+      "status": "failed",
+      "durationMs": 5470,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('tr[data-passport=\"T020001\"]')\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for locator('tr[data-passport=\"T020001\"]')\n"
+    },
+    {
+      "id": "WB04",
+      "title": "WB04 impossible July 32 must not pass date validation",
+      "status": "failed",
+      "durationMs": 4385,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Please choose a departure date from 2026-07-21 through 2026-08-04.', { exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByText('Please choose a departure date from 2026-07-21 through 2026-08-04.', { exact: true })\n"
+    },
+    {
+      "id": "WB06",
+      "title": "WB06 place order rechecks availability after another tab takes last seat",
+      "status": "failed",
+      "durationMs": 5338,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Sorry, there are no tickets available for the selected ticket class.', { exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByText('Sorry, there are no tickets available for the selected ticket class.', { exact: true })\n"
+    },
+    {
+      "id": "WB07",
+      "title": "WB07 refund information survives refunding a different order without reload",
+      "status": "failed",
+      "durationMs": 6179,
+      "error": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('region', { name: 'Refund information', exact: true })\nTimeout: 3000ms\n- Expected substring  - 1\n+ Received string     + 7\n\n- G2002\n+\n+           Refund information\n+             → \n+           Departure date: \n+           Refund amount: \n+           \n+         \n\nCall log:\n  - Expect \"toContainText\" with timeout 3000ms\n  - waiting for getByRole('region', { name: 'Refund information', exact: true })\n    7 × locator resolved to <section role=\"region\" class=\"refund-region\" aria-label=\"Refund information\">…</section>\n      - unexpected value \"\n          Refund information\n            → \n          Departure date: \n          Refund amount: \n          \n        \"\n"
+    },
+    {
+      "id": "WB11",
+      "title": "WB11 seeded holder name is a valid fuzzy upcoming-order keyword",
+      "status": "failed",
+      "durationMs": 5335,
+      "error": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  locator('.filter-error')\nExpected: \"\"\nReceived: \"Please enter a valid search condition.\"\nTimeout:  3000ms\n\nCall log:\n  - Expect \"toHaveText\" with timeout 3000ms\n  - waiting for locator('.filter-error')\n    7 × locator resolved to <div class=\"filter-error\">…</div>\n      - unexpected value \"Please enter a valid search condition.\"\n"
+    }
+  ]
+}

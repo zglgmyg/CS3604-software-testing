@@ -1,0 +1,173 @@
+{
+  "stats": {
+    "startTime": "2026-12-03T10:59:03.383Z",
+    "duration": 99777.474,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 9,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "title": "F01 essential gender success persists",
+      "status": "passed",
+      "durationMs": 2113,
+      "error": ""
+    },
+    {
+      "id": "F02",
+      "title": "F02 mobile success updates mask and persists",
+      "status": "passed",
+      "durationMs": 1602,
+      "error": ""
+    },
+    {
+      "id": "F03",
+      "title": "F03 duplicate after case-only name change is rejected",
+      "status": "failed",
+      "durationMs": 5264,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Passport number already exists.', { exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByText('Passport number already exists.', { exact: true })\n"
+    },
+    {
+      "id": "F04",
+      "title": "F04 invalid passenger mobile rejected without insert",
+      "status": "passed",
+      "durationMs": 1747,
+      "error": ""
+    },
+    {
+      "id": "F05",
+      "title": "F05 partial batch deletion preserves unselected identity",
+      "status": "passed",
+      "durationMs": 2762,
+      "error": ""
+    },
+    {
+      "id": "F06",
+      "title": "F06 batch cancel preserves all passengers",
+      "status": "passed",
+      "durationMs": 2240,
+      "error": ""
+    },
+    {
+      "id": "F07",
+      "title": "F07 upcoming booking date differs from departure and includes endpoints",
+      "status": "passed",
+      "durationMs": 2557,
+      "error": ""
+    },
+    {
+      "id": "F08",
+      "title": "F08 history booking date differs from departure date",
+      "status": "passed",
+      "durationMs": 1875,
+      "error": ""
+    },
+    {
+      "id": "WB01",
+      "title": "WB01 duplicate passport with identical name must be rejected",
+      "status": "failed",
+      "durationMs": 5174,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Passport number already exists.', { exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByText('Passport number already exists.', { exact: true })\n"
+    },
+    {
+      "id": "WB02",
+      "title": "WB02 identical names with different passports retain both identities",
+      "status": "failed",
+      "durationMs": 5498,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('tr[data-passport=\"T020001\"]')\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for locator('tr[data-passport=\"T020001\"]')\n"
+    },
+    {
+      "id": "WB04",
+      "title": "WB04 impossible July 32 must not pass date validation",
+      "status": "failed",
+      "durationMs": 4442,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Please choose a departure date from 2026-07-21 through 2026-08-04.', { exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByText('Please choose a departure date from 2026-07-21 through 2026-08-04.', { exact: true })\n"
+    },
+    {
+      "id": "WB05",
+      "title": "WB05 valid passenger name containing apostrophe is searchable in upcoming orders",
+      "status": "failed",
+      "durationMs": 5693,
+      "error": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  locator('.filter-error')\nExpected: \"\"\nReceived: \"Please enter a valid search condition.\"\nTimeout:  3000ms\n\nCall log:\n  - Expect \"toHaveText\" with timeout 3000ms\n  - waiting for locator('.filter-error')\n    7 × locator resolved to <div class=\"filter-error\">…</div>\n      - unexpected value \"Please enter a valid search condition.\"\n"
+    },
+    {
+      "id": "WB06",
+      "title": "WB06 place order rechecks availability after another tab takes last seat",
+      "status": "failed",
+      "durationMs": 5414,
+      "error": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Sorry, there are no tickets available for the selected ticket class.', { exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 3000ms\n  - waiting for getByText('Sorry, there are no tickets available for the selected ticket class.', { exact: true })\n"
+    },
+    {
+      "id": "WB07",
+      "title": "WB07 refund information survives refunding a different order without reload",
+      "status": "failed",
+      "durationMs": 6111,
+      "error": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('region', { name: 'Refund information', exact: true })\nTimeout: 3000ms\n- Expected substring  - 1\n+ Received string     + 7\n\n- G2002\n+\n+           Refund information\n+             → \n+           Departure date: \n+           Refund amount: \n+           \n+         \n\nCall log:\n  - Expect \"toContainText\" with timeout 3000ms\n  - waiting for getByRole('region', { name: 'Refund information', exact: true })\n    7 × locator resolved to <section role=\"region\" class=\"refund-region\" aria-label=\"Refund information\">…</section>\n      - unexpected value \"\n          Refund information\n            → \n          Departure date: \n          Refund amount: \n          \n        \"\n"
+    },
+    {
+      "id": "WB08",
+      "title": "WB08 successful refund removes paid state from current upcoming list",
+      "status": "failed",
+      "durationMs": 5374,
+      "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('#orders-results tr[data-order-id]')\nExpected: 0\nReceived: 1\nTimeout:  3000ms\n\nCall log:\n  - Expect \"toHaveCount\" with timeout 3000ms\n  - waiting for locator('#orders-results tr[data-order-id]')\n    7 × locator resolved to 1 element\n      - unexpected value \"1\"\n"
+    },
+    {
+      "id": "WB09",
+      "title": "WB09 late search response cannot replace home after browser Back",
+      "status": "passed",
+      "durationMs": 1255,
+      "error": ""
+    },
+    {
+      "id": "WB11",
+      "title": "WB11 seeded holder name is a valid fuzzy upcoming-order keyword",
+      "status": "failed",
+      "durationMs": 5167,
+      "error": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  locator('.filter-error')\nExpected: \"\"\nReceived: \"Please enter a valid search condition.\"\nTimeout:  3000ms\n\nCall log:\n  - Expect \"toHaveText\" with timeout 3000ms\n  - waiting for locator('.filter-error')\n    7 × locator resolved to <div class=\"filter-error\">…</div>\n      - unexpected value \"Please enter a valid search condition.\"\n"
+    },
+    {
+      "id": "C05",
+      "title": "C05 combined train filters and reset preserve current results",
+      "status": "passed",
+      "durationMs": 1294,
+      "error": ""
+    },
+    {
+      "id": "C06",
+      "title": "C06 valid recovery resets credentials and rejects old password",
+      "status": "passed",
+      "durationMs": 1774,
+      "error": ""
+    },
+    {
+      "id": "C01",
+      "title": "C01 different-name duplicate passport is rejected without adding row",
+      "status": "passed",
+      "durationMs": 2029,
+      "error": ""
+    },
+    {
+      "id": "C02",
+      "title": "C02 two passengers cannot consume one finite business seat",
+      "status": "passed",
+      "durationMs": 2107,
+      "error": ""
+    },
+    {
+      "id": "C03",
+      "title": "C03 date and keyword intersect on inclusive one-day departure range",
+      "status": "passed",
+      "durationMs": 2158,
+      "error": ""
+    },
+    {
+      "id": "C04",
+      "title": "C04 cancelling restores last business seat and allows rebooking",
+      "status": "passed",
+      "durationMs": 2186,
+      "error": ""
+    }
+  ]
+}

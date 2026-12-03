@@ -1,0 +1,11 @@
+Error: expect(locator).toBeVisible() failed
+
+Locator: locator('tr[data-passport="T020001"]')
+Expected: visible
+Timeout: 3000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 3000ms
+  - waiting for locator('tr[data-passport="T020001"]')
+
