@@ -1,0 +1,8 @@
+{
+  "startTime": "2026-12-03T10:28:10.93Z",
+  "version": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "error": "Error: Saved new password must authenticate\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+  "title": "BB-03 valid essential edit persists gender and login password",
+  "status": "failed",
+  "duration": 2805
+}

@@ -1,0 +1,7 @@
+{
+  "name": "team-02-12306-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "playwright test --config submission.config.js", "test:headed": "playwright test --config submission.config.js --headed" },
+  "devDependencies": { "@playwright/test": "1.58.2" }
+}

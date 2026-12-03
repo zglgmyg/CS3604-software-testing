@@ -1,0 +1,106 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "12306 home" [ref=e5] [cursor=pointer]:
+        - /url: "#/home"
+        - img "12306 logo" [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: 中国铁路12306
+          - generic [ref=e9]: 12306 CHINA RAILWAY
+      - generic [ref=e10]:
+        - generic [ref=e11]: team02bb90758515
+        - generic [ref=e12]: "|"
+        - link "Sign Out" [ref=e13] [cursor=pointer]:
+          - /url: "#/home"
+        - link "My 12306" [ref=e15] [cursor=pointer]:
+          - /url: "#/personal"
+        - generic [ref=e16]: 简体中文
+        - generic [ref=e17]: Contact us
+  - navigation "Main navigation" [ref=e18]:
+    - generic [ref=e19]:
+      - link "Home" [ref=e20] [cursor=pointer]:
+        - /url: "#/home"
+      - link "Booking" [ref=e22] [cursor=pointer]:
+        - /url: "#/results?from=Beijing&to=Shanghai&date=2026-07-21"
+        - text: Booking
+        - generic [ref=e23]: ⌄
+      - link "Travel guide" [ref=e25] [cursor=pointer]:
+        - /url: "#/guide?category=Ticketing"
+        - text: Travel guide
+        - generic [ref=e26]: ⌄
+  - status [ref=e27]: Passenger added successfully.
+  - main [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e30]: "Current location: Personal Center > My passengers"
+      - generic [ref=e31]:
+        - complementary [ref=e32]:
+          - heading "Personal Center" [level=2] [ref=e33]
+          - navigation "Personal center menu" [ref=e34]:
+            - link "Personal Center" [ref=e35] [cursor=pointer]:
+              - /url: "#/personal"
+            - generic [ref=e36]:
+              - link "Order center" [ref=e37] [cursor=pointer]:
+                - /url: "#/personal/orders?tab=uncompleted"
+              - link "Ticket orders" [ref=e38] [cursor=pointer]:
+                - /url: "#/personal/orders?tab=uncompleted"
+            - generic [ref=e39]:
+              - link "Personal" [ref=e40] [cursor=pointer]:
+                - /url: "#/personal/info"
+              - link "User information" [ref=e41] [cursor=pointer]:
+                - /url: "#/personal/info"
+              - link "Account security" [ref=e42] [cursor=pointer]:
+                - /url: "#/personal/security"
+              - link "Verify mobile number" [ref=e43] [cursor=pointer]:
+                - /url: "#/personal/mobile"
+            - generic [ref=e44]:
+              - link "Information management" [ref=e45] [cursor=pointer]:
+                - /url: "#/personal/passengers"
+              - link "My Passengers" [ref=e46] [cursor=pointer]:
+                - /url: "#/personal/passengers"
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]: Please enter passenger name
+            - textbox "Please enter passenger name" [ref=e51]
+            - button "Search" [ref=e52] [cursor=pointer]
+            - button "×" [ref=e53] [cursor=pointer]
+          - alert
+          - table "My passengers" [ref=e55]:
+            - rowgroup [ref=e56]:
+              - row "All All Name ID type ID number Mobile number Operation" [ref=e57]:
+                - columnheader "All All" [ref=e58]:
+                  - generic [ref=e59]:
+                    - checkbox "All" [ref=e60]
+                    - generic [ref=e61]: All
+                - columnheader "Name" [ref=e62]
+                - columnheader "ID type" [ref=e63]
+                - columnheader "ID number" [ref=e64]
+                - columnheader "Mobile number" [ref=e65]
+                - columnheader "Operation" [ref=e66]
+            - rowgroup [ref=e67]:
+              - row "Team02 Explorer Foreign passport P90758515 — Protected" [ref=e68]:
+                - cell [ref=e69]
+                - cell "Team02 Explorer" [ref=e70]
+                - cell "Foreign passport" [ref=e71]
+                - cell "P90758515" [ref=e72]
+                - cell "—" [ref=e73]
+                - cell "Protected" [ref=e74]
+              - row "Select P73354255 Same Name 696640 Foreign passport P73354255 13800000043 Delete" [ref=e75]:
+                - cell "Select P73354255" [ref=e76]:
+                  - checkbox "Select P73354255" [ref=e77]
+                - cell "Same Name 696640" [ref=e78]
+                - cell "Foreign passport" [ref=e79]
+                - cell "P73354255" [ref=e80]
+                - cell "13800000043" [ref=e81]
+                - cell "Delete" [ref=e82]:
+                  - button "Delete" [ref=e83] [cursor=pointer]
+          - generic [ref=e84]:
+            - button "Batch deletion" [ref=e85] [cursor=pointer]
+            - button "Add new passengers" [ref=e86] [cursor=pointer]
+  - contentinfo [ref=e87]:
+    - paragraph [ref=e88]: COPYRIGHT©2008-2025 CHINA ACADEMY OF RAILWAY SCIENCES CORPORATION LIMITED, ALL RIGHTS RESERVED
+    - paragraph [ref=e89]: "京公网安备 11010802038392号 | 京ICP备05020493号-4 | ICP证: 京B2-20202537"
+    - paragraph [ref=e90]: Privacy Policy | Cookie Statement
+```

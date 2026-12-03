@@ -1,0 +1,82 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "12306 home" [ref=e5] [cursor=pointer]:
+        - /url: "#/home"
+        - img "12306 logo" [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: 中国铁路12306
+          - generic [ref=e9]: 12306 CHINA RAILWAY
+      - generic [ref=e10]:
+        - link "Login" [ref=e11] [cursor=pointer]:
+          - /url: "#/login"
+        - link "Register" [ref=e12] [cursor=pointer]:
+          - /url: "#/register"
+        - link "My 12306" [ref=e14] [cursor=pointer]:
+          - /url: "#/login"
+        - generic [ref=e15]: 简体中文
+        - generic [ref=e16]: Contact us
+  - navigation "Main navigation" [ref=e17]:
+    - generic [ref=e18]:
+      - link "Home" [ref=e19] [cursor=pointer]:
+        - /url: "#/home"
+      - link "Booking" [ref=e21] [cursor=pointer]:
+        - /url: "#/results?from=Beijing&to=Shanghai&date=2026-07-21"
+        - text: Booking
+        - generic [ref=e22]: ⌄
+      - link "Travel guide" [ref=e24] [cursor=pointer]:
+        - /url: "#/guide?category=Ticketing"
+        - text: Travel guide
+        - generic [ref=e25]: ⌄
+  - status [ref=e26]: Logout successful.
+  - main [ref=e27]:
+    - region "Home banners" [ref=e28]:
+      - img "Banner 1" [ref=e29]
+      - button "Next banner" [ref=e31] [cursor=pointer]
+    - region "Ticket search" [ref=e36]:
+      - generic [ref=e37]:
+        - generic [ref=e38]: ◷
+        - text: The 12306.cn website provides information query and ticket refund services 24 hours a day; ticket sales and endorsement are available from 5:00 to 23:30.
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]: From
+          - textbox "From" [ref=e43]: Beijing
+        - generic [ref=e44]:
+          - generic [ref=e45]: To
+          - textbox "To" [ref=e46]: Shanghai
+        - generic [ref=e47]:
+          - generic [ref=e48]: Date
+          - textbox "Date" [ref=e49]: 2026-07-21
+        - button "Search" [ref=e51] [cursor=pointer]
+    - generic [ref=e52]:
+      - region "Quick Guide" [ref=e53]:
+        - heading "Quick Guide" [level=2] [ref=e54]
+        - generic [ref=e55]:
+          - link "How to book tickets online?" [ref=e56] [cursor=pointer]:
+            - /url: "#/guide?category=Ticketing&q=book-online"
+          - link "How to change or refund tickets?" [ref=e57] [cursor=pointer]:
+            - /url: "#/guide?category=Endorsement+and+refund&q=change-refund"
+          - link "How to check train status?" [ref=e58] [cursor=pointer]:
+            - /url: "#/guide?category=Miscellaneous&q=train-status"
+          - link "How to use 12306 mobile app?" [ref=e59] [cursor=pointer]:
+            - /url: "#/guide?category=Miscellaneous&q=mobile-app"
+        - link "More" [ref=e60] [cursor=pointer]:
+          - /url: "#/guide?category=Ticketing"
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - strong [ref=e63]: Book with confidence
+          - generic [ref=e64]: Real-name ticketing, transparent fares and secure payment.
+        - generic [ref=e65]:
+          - strong [ref=e66]: Travel across China
+          - generic [ref=e67]: High-speed and conventional services on one platform.
+        - generic [ref=e68]:
+          - strong [ref=e69]: Manage every trip
+          - generic [ref=e70]: Uncompleted, upcoming and historical orders in one place.
+  - contentinfo [ref=e71]:
+    - paragraph [ref=e72]: COPYRIGHT©2008-2025 CHINA ACADEMY OF RAILWAY SCIENCES CORPORATION LIMITED, ALL RIGHTS RESERVED
+    - paragraph [ref=e73]: "京公网安备 11010802038392号 | 京ICP备05020493号-4 | ICP证: 京B2-20202537"
+    - paragraph [ref=e74]: Privacy Policy | Cookie Statement
+```

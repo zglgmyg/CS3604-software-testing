@@ -1,0 +1,8 @@
+{
+  "startTime": "2026-12-03T10:27:55.79Z",
+  "version": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('row').filter({ has: getByText('P60779044', { exact: true }) })\nExpected substring: \u001b[32m\"Same Name 887154\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('row').filter({ has: getByText('P60779044', { exact: true }) })\u001b[22m\n",
+  "title": "BB-02 adding same-name passenger preserves both passport identities",
+  "status": "failed",
+  "duration": 13069
+}

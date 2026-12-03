@@ -1,0 +1,13 @@
+{
+  "account": {
+    "username": "team02bb90385984",
+    "passport": "P90385984"
+  },
+  "person": {
+    "name": "Inventory 303054",
+    "passport": "P65551417"
+  },
+  "status": 400,
+  "error": "Sorry, there are no tickets available for the selected ticket class.",
+  "firstOrder": "E20260721021954AFDF"
+}

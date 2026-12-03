@@ -1,0 +1,105 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "12306 home" [ref=e5] [cursor=pointer]:
+        - /url: "#/home"
+        - img "12306 logo" [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: 中国铁路12306
+          - generic [ref=e9]: 12306 CHINA RAILWAY
+      - generic [ref=e10]:
+        - generic [ref=e11]: team02bb36286069
+        - generic [ref=e12]: "|"
+        - link "Sign Out" [ref=e13] [cursor=pointer]:
+          - /url: "#/home"
+        - link "My 12306" [ref=e15] [cursor=pointer]:
+          - /url: "#/personal"
+        - generic [ref=e16]: 简体中文
+        - generic [ref=e17]: Contact us
+  - navigation "Main navigation" [ref=e18]:
+    - generic [ref=e19]:
+      - link "Home" [ref=e20] [cursor=pointer]:
+        - /url: "#/home"
+      - link "Booking" [ref=e22] [cursor=pointer]:
+        - /url: "#/results?from=Beijing&to=Shanghai&date=2026-07-21"
+        - text: Booking
+        - generic [ref=e23]: ⌄
+      - link "Travel guide" [ref=e25] [cursor=pointer]:
+        - /url: "#/guide?category=Ticketing"
+        - text: Travel guide
+        - generic [ref=e26]: ⌄
+  - main [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]: "Current location: Personal Center > My passengers"
+      - generic [ref=e30]:
+        - complementary [ref=e31]:
+          - heading "Personal Center" [level=2] [ref=e32]
+          - navigation "Personal center menu" [ref=e33]:
+            - link "Personal Center" [ref=e34] [cursor=pointer]:
+              - /url: "#/personal"
+            - generic [ref=e35]:
+              - link "Order center" [ref=e36] [cursor=pointer]:
+                - /url: "#/personal/orders?tab=uncompleted"
+              - link "Ticket orders" [ref=e37] [cursor=pointer]:
+                - /url: "#/personal/orders?tab=uncompleted"
+            - generic [ref=e38]:
+              - link "Personal" [ref=e39] [cursor=pointer]:
+                - /url: "#/personal/info"
+              - link "User information" [ref=e40] [cursor=pointer]:
+                - /url: "#/personal/info"
+              - link "Account security" [ref=e41] [cursor=pointer]:
+                - /url: "#/personal/security"
+              - link "Verify mobile number" [ref=e42] [cursor=pointer]:
+                - /url: "#/personal/mobile"
+            - generic [ref=e43]:
+              - link "Information management" [ref=e44] [cursor=pointer]:
+                - /url: "#/personal/passengers"
+              - link "My Passengers" [ref=e45] [cursor=pointer]:
+                - /url: "#/personal/passengers"
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]: Please enter passenger name
+            - textbox "Please enter passenger name" [ref=e50]
+            - button "Search" [ref=e51] [cursor=pointer]
+            - button "×" [ref=e52] [cursor=pointer]
+          - alert
+          - table "My passengers" [ref=e54]:
+            - rowgroup [ref=e55]:
+              - row "All All Name ID type ID number Mobile number Operation" [ref=e56]:
+                - columnheader "All All" [ref=e57]:
+                  - generic [ref=e58]:
+                    - checkbox "All" [ref=e59]
+                    - generic [ref=e60]: All
+                - columnheader "Name" [ref=e61]
+                - columnheader "ID type" [ref=e62]
+                - columnheader "ID number" [ref=e63]
+                - columnheader "Mobile number" [ref=e64]
+                - columnheader "Operation" [ref=e65]
+            - rowgroup [ref=e66]:
+              - row "Team02 Explorer Foreign passport P36286069 — Protected" [ref=e67]:
+                - cell [ref=e68]
+                - cell "Team02 Explorer" [ref=e69]
+                - cell "Foreign passport" [ref=e70]
+                - cell "P36286069" [ref=e71]
+                - cell "—" [ref=e72]
+                - cell "Protected" [ref=e73]
+              - row "Select P23261984 Exact Duplicate 354871 Foreign passport P23261984 13900000044 Delete" [ref=e74]:
+                - cell "Select P23261984" [ref=e75]:
+                  - checkbox "Select P23261984" [ref=e76]
+                - cell "Exact Duplicate 354871" [ref=e77]
+                - cell "Foreign passport" [ref=e78]
+                - cell "P23261984" [ref=e79]
+                - cell "13900000044" [ref=e80]
+                - cell "Delete" [ref=e81]:
+                  - button "Delete" [ref=e82] [cursor=pointer]
+          - generic [ref=e83]:
+            - button "Batch deletion" [ref=e84] [cursor=pointer]
+            - button "Add new passengers" [ref=e85] [cursor=pointer]
+  - contentinfo [ref=e86]:
+    - paragraph [ref=e87]: COPYRIGHT©2008-2025 CHINA ACADEMY OF RAILWAY SCIENCES CORPORATION LIMITED, ALL RIGHTS RESERVED
+    - paragraph [ref=e88]: "京公网安备 11010802038392号 | 京ICP备05020493号-4 | ICP证: 京B2-20202537"
+    - paragraph [ref=e89]: Privacy Policy | Cookie Statement
+```

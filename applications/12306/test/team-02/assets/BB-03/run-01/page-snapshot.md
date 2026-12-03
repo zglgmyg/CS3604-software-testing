@@ -1,0 +1,54 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "12306 home" [ref=e5] [cursor=pointer]:
+        - /url: "#/home"
+        - img "12306 logo" [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: 中国铁路12306
+          - generic [ref=e9]: 12306 CHINA RAILWAY
+      - generic [ref=e10]:
+        - link "Login" [ref=e11] [cursor=pointer]:
+          - /url: "#/login"
+        - link "Register" [ref=e12] [cursor=pointer]:
+          - /url: "#/register"
+        - link "My 12306" [ref=e14] [cursor=pointer]:
+          - /url: "#/login"
+        - generic [ref=e15]: 简体中文
+        - generic [ref=e16]: Contact us
+  - navigation "Main navigation" [ref=e17]:
+    - generic [ref=e18]:
+      - link "Home" [ref=e19] [cursor=pointer]:
+        - /url: "#/home"
+      - link "Booking" [ref=e21] [cursor=pointer]:
+        - /url: "#/results?from=Beijing&to=Shanghai&date=2026-07-21"
+        - text: Booking
+        - generic [ref=e22]: ⌄
+      - link "Travel guide" [ref=e24] [cursor=pointer]:
+        - /url: "#/guide?category=Ticketing"
+        - text: Travel guide
+        - generic [ref=e25]: ⌄
+  - main [ref=e26]:
+    - generic [ref=e29]:
+      - heading "Login" [level=1] [ref=e30]
+      - generic [ref=e31]:
+        - generic [ref=e32]: Email/Username/Mobile number
+        - textbox "Email/Username/Mobile number" [ref=e33]: team02bb16272480
+      - generic [ref=e34]:
+        - generic [ref=e35]: Password
+        - textbox "Password" [ref=e36]: Password123!X
+      - link "Forgot password?" [ref=e38] [cursor=pointer]:
+        - /url: "#/forgot-password"
+      - button "LOGIN" [active] [ref=e39] [cursor=pointer]
+      - paragraph [ref=e40]:
+        - link "No account yet? Register now." [ref=e41] [cursor=pointer]:
+          - /url: "#/register"
+      - alert [ref=e43]: Incorrect password.
+  - contentinfo [ref=e44]:
+    - paragraph [ref=e45]: COPYRIGHT©2008-2025 CHINA ACADEMY OF RAILWAY SCIENCES CORPORATION LIMITED, ALL RIGHTS RESERVED
+    - paragraph [ref=e46]: "京公网安备 11010802038392号 | 京ICP备05020493号-4 | ICP证: 京B2-20202537"
+    - paragraph [ref=e47]: Privacy Policy | Cookie Statement
+```

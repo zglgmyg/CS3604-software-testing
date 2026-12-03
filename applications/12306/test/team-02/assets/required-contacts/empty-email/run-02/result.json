@@ -1,0 +1,7 @@
+{
+  "startTime": "2026-12-03T10:47:18.388Z",
+  "error": "Error: Missing required contact must be rejected\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+  "version": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "status": "failed",
+  "title": "BB-06 passenger validation and correction: Email address"
+}

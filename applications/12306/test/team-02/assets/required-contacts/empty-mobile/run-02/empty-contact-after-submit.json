@@ -1,0 +1,13 @@
+{
+  "account": {
+    "username": "team02bb71158812",
+    "passport": "P71158812"
+  },
+  "person": {
+    "name": "Validation 439073",
+    "passport": "P56149067"
+  },
+  "variant": "Mobile number",
+  "httpStatus": 200,
+  "message": "Passenger added successfully."
+}

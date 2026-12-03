@@ -1,0 +1,19 @@
+{
+  "account": {
+    "username": "team02bb60803961",
+    "passport": "P60803961"
+  },
+  "person": {
+    "name": "Validation 472946",
+    "passport": "P73239457"
+  },
+  "variant": "Email address",
+  "values": {
+    "Name": "Validation 472946",
+    "Passport number": "P73239457",
+    "Passport expiration date": "2028-12-31",
+    "Date of birth": "1999-02-20",
+    "Email address": "",
+    "Mobile number": "13800000043"
+  }
+}

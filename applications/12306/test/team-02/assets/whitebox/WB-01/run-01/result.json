@@ -1,0 +1,7 @@
+{
+  "title": "WB-01 identical passenger identity must reject duplicate rather than update",
+  "status": "failed",
+  "error": "Error: REQ-7.2 requires duplicate passport rejection\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+  "duration": 3003,
+  "startTime": "2026-12-03T11:05:05.247Z"
+}
